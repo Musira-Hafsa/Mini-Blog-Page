@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mini Blog Homepage</title>
+</head>
+<body>
+<h1> ⭐My Blogs</h1>
+
+<div class="blog-card" ondblclick="highlightCard(this)">
+    <img src="./sunrise-9531906_1280.jpg" onmouseover="src='pietro-de-grandi-T7K4aEPoGGk-unsplash.jpg'">
+   <h2>🌍 My Travel to Northern Areas </h2>
+   <p>
+      Last summer, I visited the breathtaking valleys of Northern Pakistan.
+      The mountains were covered with snow, and the rivers were crystal clear...
+     </p>
+    <p id="more1" class="hidden">
+      I stayed in Hunza for a week and explored Karimabad, Attabad Lake, and Khunjerab Pass.
+      The people were incredibly welcoming, and the food was delicious.
+   </p>
+   <button onclick="toggleText('more1',this)"> Read More </button>
+</div>
+
+
+<div class="blog-card" ondblclick="highlightCard(this)">
+    <img src="./krisztian-tabori-ZQf4jzkpz1k-unsplash.jpg" onmouseover="src='brunno-tozzo-GAIC2WHxm5A-unsplash.jpg'">
+
+   <h2>🍔 My Food Adventure </h2>
+   <p>
+     Food is love, food is life! Last weekend I tried street food in Karachi.
+      From spicy bun kababs to gol gappas, every bite was amazing...
+     </p>
+    <p id="more2" class="hidden">
+      The highlight was Nihari at Burns Road — the taste was unforgettable!
+      Karachi truly is heaven for foodies like me.
+   </p>
+   <button onclick="toggleText('more2',this)"> Read More </button>
+</div>
+
+
+<div class="blog-card" ondblclick="highlightCard(this)">
+    
+    <img src="./crew-4Hg8LH9Hoxc-unsplash.jpg" onmouseover="src='ferenc-almasi-NzERTNpnaDw-unsplash.jpg'">
+
+   <h2>📚 How I Started Learning JavaScript </h2>
+   <p>
+      I was always scared of coding, but then I decided to give JavaScript a try.
+      At first it looked confusing, but slowly things started to make sense...
+     </p>
+    <p id="more3" class="hidden">
+      Events like `onclick`, `onblur`, and `onfocus` helped me create
+      interactive pages. Now I enjoy coding small projects every day!
+   </p>
+   <button onclick="toggleText('more3',this)"> Read More </button>
+</div>
+
+<div class="blog-card">
+   <h2 id="title1"> 🎨 My Art Journey</h2>
+   <p>  I started painting during lockdown. At first, it was just fun, 
+        but later I realized it helped me express emotions...</p>
+   <button onclick="highlightTitle('title1')">Highlight Title</button>
+</div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
